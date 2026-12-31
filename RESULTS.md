@@ -1,5 +1,11 @@
 # Results
 
+## 31 December 2026, local Relay (current code, not yet released)
+
+All 20 sites passed with `check.cjs` against a throwaway local Relay. No message was sent.
+
+Seen: one 404 in the browser console on the Volt Electrical hosted-link page; cause not checked.
+
 ## 30 December 2026, published sites against relayhq.app (Relay 0.409)
 
 All 20 sites passed at 390 px wide: each sent a made-up request, or placed a shop order, or asked the chat.
